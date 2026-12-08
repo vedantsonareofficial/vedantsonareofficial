@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 🔭 I'm currently working on Sustain, a live platform that connects event organizers with NGOs to redistribute surplus food, and a personal AI project using RAG<br>👯 I'm looking to collaborate on social-impact tech, open-source web projects, and beginner-friendly ML projects<br>🤝 I'm looking for help with taking my RAG-based AI project from prototype to something deployable<br>🌱 I'm currently learning Machine Learning, RAG & LLMs, and deploying data science projects<br>💬 Ask me about Next.js, Supabase, building Sustain, or getting started with data science in Python<br>⚡ Fun fact: I built an interactive 3D globe (React Three Fiber) for a food-donation app<br>
 
 
@@ -15,8 +15,6 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=vedantsonareofficial&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=vedantsonareofficial&limit=5&theme=dark&combine_all_yearly_contributions=true)
